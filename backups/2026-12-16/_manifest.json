@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-17T03:01:31.041Z",
+  "date": "2026-12-16",
+  "stats": {
+    "ctr_guarulhos_cadastros": 70,
+    "calendar_notes": 0,
+    "service_records": 1759,
+    "tax_payments": 51,
+    "client_contacts": 997,
+    "comprovantes": 296,
+    "creditos_pendentes": 5,
+    "daily_backups": 115,
+    "dsv_envio_clientes": 47,
+    "dsv_envios_envelopes": 7,
+    "equipment_expenses": 27,
+    "historico_recebimentos": 284,
+    "orcamentos_historico": 10,
+    "taxas_pendentes": 20,
+    "user_autoload_settings": 1,
+    "user_roles": 4
+  },
+  "errors": {
+    "dsv_requirement_control": "GitHub 500: ",
+    "amlurb_cadastros": "GitHub 500: ",
+    "obra_limpa_abc_cadastros": "GitHub 403: {\"message\":\"The rule did not run because of a timeout.\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"403\"}",
+    "liberacao_bombeiros": "GitHub 403: {\"message\":\"The rule did not run because of a timeout.\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"403\"}",
+    "service_prices": "GitHub 403: {\"message\":\"The rule did not run because of a timeout.\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"403\"}",
+    "service_price_taxes": "GitHub 403: {\"message\":\"The rule did not run because of a timeout.\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"403\"}"
+  },
+  "status": "partial",
+  "total": 3693
+}
